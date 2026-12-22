@@ -13,7 +13,7 @@
 ## Find me
 
 - 🌐 [novatix.agency](https://novatix.agency)
-- 💼 [LinkedIn](https://www.linkedin.com/in/hammad-ahmad-b12453436/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hammad-ahmad-novatix/)
 - 🏢 [Novatix Agency on GitHub](https://github.com/novatix-agency)
 
 ## Free calculators people use most
