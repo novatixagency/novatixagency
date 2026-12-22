@@ -4,11 +4,12 @@
 
 ## What I build
 
-- **Novatix Agency** — software house: free online tools, AI voice agents, hosted dialer — https://novatix.agency
+- **Novatix Agency** — SEO, WordPress and web development agency, free online tools — https://novatix.agency
 - **CVMSN** — free resume builder, 100 ATS-friendly templates — https://cvmsn.com
 - **Ilm-ul-Adad** — Abjad numerology readings in 16 languages — https://ilmadad.com
 - **GrowthPilot** — SEO growth platform for small businesses
-- **Hosted Dialer** — Vicidial-based hosted dialer for call centres
+- **Technologies** — SEO, WordPress, React, Next.js, TypeScript, JavaScript, PHP, HTML, CSS, Google Analytics, Search Console
+- **Location** — Houston, Texas | info@novatix.agency
 
 ## Find me
 
